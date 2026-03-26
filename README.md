@@ -1,4 +1,5 @@
 # Prizara ( in Progress )
+developing the app.
 
 An AI-powered price tracker that monitors product prices from any e-commerce site and alerts you when prices drop.
 
