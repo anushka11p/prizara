@@ -90,5 +90,3 @@ CREATE INDEX products_user_id_idx ON products(user_id);
 CREATE INDEX price_history_product_id_idx ON price_history(product_id);
 CREATE INDEX price_history_checked_at_idx ON price_history(checked_at DESC);
 ```
-
-## Made by Anushka
